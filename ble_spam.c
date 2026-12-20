@@ -161,7 +161,7 @@ static EspBoostCmd get_esp_boost_cmd(const Attack* attack) {
     return EspBoostCmdRandom;
 }
 
-static uint16_t delays[] = {20, 50, 100, 200, 500};
+static uint16_t delays[] = {1,20, 50, 100, 200, 500};
 
 typedef struct {
     Ctx ctx;
